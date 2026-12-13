@@ -136,12 +136,14 @@ extra:
 
 # ── Navigation ───────────────────────────────────────────────
 nav:
-  - Home:
-      - Welcome: index.md
+- Home:
+  - Welcome: index.md
 
-  - About Me:
-      - Introduction: about/index.md
+- About Me:
+  - Introduction: about/index.md
 
- 
-  - Projects:
-      - Overview: projects/index.md
+- Documentation:
+  - Overview: documentation/index.md
+
+- Projects:
+  - Overview: projects/index.md

@@ -3,7 +3,9 @@
 <div class="about-profile" markdown>
 
 <div class="profile-image" markdown>
-![Sonam Chimi](https://drive.google.com/file/d/1pXsm7FYxQnnxL8M9xv_ABC1j-2LZDsyY/view?usp=sharing)
+
+![Sonam Chimi](https://drive.google.com/thumbnail?id=1pXsm7FYxQnnxL8M9xv_ABC1j-2LZDsyY&sz=w800)
+
 </div>
 
 <div class="profile-info" markdown>

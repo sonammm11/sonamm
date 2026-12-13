@@ -3,7 +3,7 @@
 <div class="about-profile" markdown>
 
 <div class="profile-image" markdown>
-![Sonam Chimi](https://drive.google.com/thumbnail?id=1XpVghCFdPBU_flmhSBTXg3IRLTQ4sQqi&sz=w800)
+![Sonam Chimi](https://drive.google.com/file/d/1pXsm7FYxQnnxL8M9xv_ABC1j-2LZDsyY/view?usp=sharing)
 </div>
 
 <div class="profile-info" markdown>
@@ -35,9 +35,7 @@ Hello, I am Sonam, and I enjoy studying subjects like Maths, English, Science, a
 <div markdown>
 
 <span class="skill-badge">Python</span>
-<span class="skill-badge">HTML & CSS</span>
-<span class="skill-badge">Markdown</span>
-<span class="skill-badge">Git & GitHub</span>
+<span class="skill-badge">Critical Thinking</span>
 <span class="skill-badge">Problem Solving</span>
 <span class="skill-badge">Creative Writing</span>
 

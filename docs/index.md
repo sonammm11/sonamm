@@ -1,31 +1,29 @@
 ---
 hide:
-  - navigation
-  - toc
+- navigation
+- toc
 ---
 
 <!-- Hero Section -->
-<!-- 👇 Replace YOUR_FILE_ID with your Google Drive image file ID -->
-<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.85), rgba(26,35,126,0.9)), url('https://drive.google.com/thumbnail?id=1XpVghCFdPBU_flmhSBTXg3IRLTQ4sQqi&sz=w1600') center/cover no-repeat;" markdown>
+<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.85), rgba(26,35,126,0.9)), url('https://drive.google.com/thumbnail?id=1qAygXIbIvDsc02WertprQ6E5GKTQ3RA4&sz=w1600') center/cover no-repeat;" markdown>
 
+# Hi, I'm Sonam
 
-# 👋 Welcome to My Documentation Site
-
-_A place to document my journey, learning, and projects._
+_A space to document what I'm learning, reading, and building._
 
 </div>
 
 ---
 
-## 🚀 Quick Navigation
+## Explore
 
 <div class="card-grid" markdown>
 
 <div class="card" markdown>
 
-### 🧑‍💻 About Me
+### About Me
 
-Learn more about who I am, my background, education, and skills.
+Learn more about who I am, what I study, and the things I enjoy doing.
 
 [:octicons-arrow-right-24: Go to About Me](about/index.md)
 
@@ -33,7 +31,7 @@ Learn more about who I am, my background, education, and skills.
 
 <div class="card" markdown>
 
-### 📚 Documentation
+### Documentation
 
 Browse my notes, guides, and learning materials organized by topic.
 
@@ -43,9 +41,9 @@ Browse my notes, guides, and learning materials organized by topic.
 
 <div class="card" markdown>
 
-### 🏗️ Projects
+### Projects
 
-Explore my project portfolio with detailed documentation for each one.
+Explore my builds, coding experiments, and creative projects.
 
 [:octicons-arrow-right-24: See Projects](projects/index.md)
 
@@ -55,21 +53,11 @@ Explore my project portfolio with detailed documentation for each one.
 
 ---
 
-## 📖 How to Use This Site
+## What's Inside
 
 | Tab | What You'll Find |
 |-----|-----------------|
 | **Home** | This welcome page with quick links |
 | **About Me** | My introduction, skills, and contact info |
-| **Documentation** | Notes and guides on various topics |
-| **Projects** | Detailed documentation for each project |
-
-!!! tip "For Students Using This Template"
-
-    This site is built with **MkDocs Material**.  
-    Everything is written in **Markdown** — just edit the `.md` files in the `docs/` folder!  
-    Check the [README](https://github.com/yourusername/yourrepo) for setup instructions.
-    if you want to test in your local machine, use this command: 
-    - pip install mkdocs-material
-    - mkdocs serve --livereload
-    - Open http://127.0.0.1:8000
+| **Documentation** | Notes and guides on things I'm learning |
+| **Projects** | Detailed documentation for my builds and experiments |

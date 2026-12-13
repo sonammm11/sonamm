@@ -132,10 +132,7 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/yourusername      # ← Change
       name: GitHub
-    - icon: fontawesome/brands/linkedin
-      link: https://linkedin.com/in/yourusername  # ← Change
-      name: LinkedIn
-  generator: false                                 # hide "Made with MkDocs"
+                    # hide "Made with MkDocs"
 
 # ── Navigation ───────────────────────────────────────────────
 nav:
@@ -145,11 +142,6 @@ nav:
   - About Me:
       - Introduction: about/index.md
 
-  - Documentation:
-      - Overview: documentation/index.md
-      - Getting Started Guide: documentation/getting-started.md
-      - Softwares : documentation/installation.md 
-      - Github : documentation/newfile.md
-      
+ 
   - Projects:
       - Overview: projects/index.md

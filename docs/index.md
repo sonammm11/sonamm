@@ -5,7 +5,7 @@ hide:
 ---
 
 <!-- Hero Section -->
-<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.75), rgba(26,35,126,0.85)), url('https://drive.google.com/thumbnail?id=1I8GDtuawyu0bCf5FF5ckOKOKNGOC9HFVws&sz=w1600') center/cover no-repeat; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);" markdown>
+<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.65)), url('https://lh3.googleusercontent.com/d/1I8GDtuawyu0bCf5FF5ckOKNGOC9HFVws=w1600') center/cover no-repeat; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);" markdown>
 
 # Hi, I'm Sonam
 

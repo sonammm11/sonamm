@@ -5,13 +5,14 @@ hide:
 ---
 
 <!-- Hero Section -->
-<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.85), rgba(26,35,126,0.9)), url('https://drive.google.com/thumbnail?id=1qAygXIbIvDsc02WertprQ6E5GKTQ3RA4&sz=w1600') center/cover no-repeat;" markdown>
+<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.75), rgba(26,35,126,0.85)), url('https://drive.google.com/thumbnail?id=1I8GDtuawyu0bCf5FF5ckOKOKNGOC9HFVws&sz=w1600') center/cover no-repeat; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);" markdown>
 
 # Hi, I'm Sonam
 
-_A space to document what I'm learning, reading, and building._
+_Turning ideas into working hardware — my Fab Academy journey._
 
 </div>
+
 
 ---
 

@@ -34,17 +34,17 @@ A clear expectations and access plan draft for all user and core team member.
 
 <div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1Lj5d11XVvTUJN1gPjvFBOS0ZFoCAJX6v&sz=w800');" markdown>
 
-### 🚀 Software Installation
+### 🚀 Blink
 
-Mostly used software in Fab Lab
+This is my project
 
-[:octicons-arrow-right-24: Read Guide](installation.md)
+[:octicons-arrow-right-24: Read Guide](Blink.md)
+
 
 </div>
 
 
-<div class="doc-card" style="background-image: url('https://fabacademy.org/2025/labs/dgi/students/tsheyang-tshewang/images/week04/a_ide.jpg');" markdown>
-
+<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1UGgAGV3uKOXojuFzoQuHBpy3VYf6w8Gc&sz=w1600');" markdown>
 ### 📝 Blank Template
 
 Copy this template to create new documentation pages quickly.
@@ -72,7 +72,6 @@ Copy this template to create new documentation pages quickly.
         nav:
           - Documentation:
               - Overview: documentation/index.md
-              - Getting Started Guide: documentation/getting-started.md
               - "📝 Blank Template": documentation/template.md
               - My New Topic: documentation/my-new-topic.md    # ← add here
         ```

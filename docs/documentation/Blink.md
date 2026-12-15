@@ -16,13 +16,15 @@ I wanted to build Blink because in places like classrooms or study halls, phones
 
 Using two ESP32 boards connected over Wi-Fi / ESP-NOW, the device lets you scroll through short preset messages using physical buttons and send one with a single click. When a message arrives, an LED flashes and the message appears right on the screen.
 
-<!-- ADD IMAGE HERE: Final Blink product photo / hero render -->
+<img src="./prototype_blink.webp" alt="Blink Prototype Concept" width="450">
+
+*Blink handheld prototype concept featuring a recessed OLED display, tactile navigation buttons, and a status indicator.*
 
 ---
 
 ## System Flowchart
 
-<!-- ADD IMAGE HERE: System flowchart diagram -->
+<img src="./flowchart.jpeg" alt="Blink System Flowchart" width="450">
 
 *System state flow showing ESP32 initialization, ESP-NOW connection, button navigation, message transmission, and incoming LED/OLED alerts.*
 
@@ -105,12 +107,17 @@ Because Blink is built for quiet study halls and classrooms, it avoids loud buzz
 ### From Sketch to Concept
 I started by sketching a compact, pager-inspired handheld form factor that keeps the 0.96" OLED screen recessed for protection, groups the navigation and action buttons for comfortable thumb control, and includes a dedicated power switch, status LED indicator, and corner keychain loop for everyday portability.
 
-<!-- ADD IMAGE HERE: Hand-drawn sketch and labeled outer design concept -->
+<div style="display: flex; gap: 16px; flex-wrap: wrap;">
+  <img src="./sketch.jpg" alt="Initial Hand-Drawn Sketch of Blink Enclosure" width="320">
+  <img src="./prototype_blink.webp" alt="Blink Outer Enclosure Render" width="320">
+</div>
+
+*Left: Initial hand-drawn layout sketch showing button placement and keychain loop. Right: Outer enclosure render showing the screen window and button layout.*
 
 ### Final Clean Enclosure & Internal Hardware Layout
 To keep the exterior minimalist, the final outer shell removes molded text labels in favor of clean tactile iconography. Inside, the housing is partitioned to hold the ESP32 board, 0.96" I2C OLED display, four tactile push buttons, 5mm status LED with a 220Ω resistor, and a 3.7V LiPo battery pack.
 
-<!-- ADD IMAGE HERE: Clean outer enclosure render, exploded hardware layout, CAD, and slicer screenshots -->
+<!-- ADD IMAGE HERE: Clean navy blue enclosure render, exploded hardware layout, CAD, and slicer screenshots -->
 
 ---
 

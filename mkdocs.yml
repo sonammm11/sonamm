@@ -20,12 +20,12 @@ theme:
   custom_dir: docs/overrides              # for future template overrides
   language: en
 
-  palette:
+ palette:
     # Light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: teal
+      primary: light blue
+      accent: cyan
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
@@ -33,8 +33,8 @@ theme:
     # Dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: teal
+      primary: light blue
+      accent: cyan
       toggle:
         icon: material/brightness-4
         name: Switch to light mode

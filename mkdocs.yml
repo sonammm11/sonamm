@@ -20,7 +20,7 @@ theme:
   custom_dir: docs/overrides              # for future template overrides
   language: en
 
- palette:
+  palette:
     # Light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default

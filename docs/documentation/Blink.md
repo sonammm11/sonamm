@@ -16,7 +16,7 @@ I wanted to build Blink because in places like classrooms or study halls, phones
 
 Using two ESP32 boards connected over Wi-Fi / ESP-NOW, the device lets you scroll through short preset messages using physical buttons and send one with a single click. When a message arrives, an LED flashes and the message appears right on the screen.
 
-<img src="./prototype_blink.webp" alt="Blink Prototype Concept" width="450">
+<img src="/sonamm/documentation/prototype_blink.webp" alt="Blink Prototype Concept" width="450">
 
 *Blink handheld prototype concept featuring a recessed OLED display, tactile navigation buttons, and a status indicator.*
 
@@ -24,7 +24,7 @@ Using two ESP32 boards connected over Wi-Fi / ESP-NOW, the device lets you scrol
 
 ## System Flowchart
 
-<img src="./flowchart.jpeg" alt="Blink System Flowchart" width="450">
+<img src="/sonamm/documentation/flowchart.jpeg" alt="Blink System Flowchart" width="450">
 
 *System state flow showing ESP32 initialization, ESP-NOW connection, button navigation, message transmission, and incoming LED/OLED alerts.*
 
@@ -39,7 +39,7 @@ Before wiring the circuit and designing the enclosure, I researched peer-to-peer
 * **OLED Display Integration:** [Random Nerd Tutorials — ESP32 SSD1306 OLED Display](https://randomnerdtutorials.com/esp32-ssd1306-oled-display-arduino-ide/) — Verified I2C wiring (`GPIO 21` SDA / `GPIO 22` SCL) and `0x3C` screen initialization.
 * **GPIO & Button Wiring:** [ESP32 Push Button & Internal Pull-Up Guide](https://www.youtube.com/watch?v=vrCNs3y4ddQ) — Checked internal pull-up pin behavior (`INPUT_PULLUP`) and strapping pin precautions before assigning button GPIOs.
 
-<!-- ADD IMAGE HERE: Screenshots of ESP32 pinout diagram and reference research -->
+<!-- ADD IMAGE HERE: <img src="/sonamm/documentation/research-pinout.jpg" alt="ESP32 Pinout Reference" width="450"> -->
 
 ---
 
@@ -58,13 +58,13 @@ Before wiring the circuit and designing the enclosure, I researched peer-to-peer
 * **Tactile Button Navigation:** Four physical buttons make scrolling through preset messages and sending them quick and distraction-free without looking at a phone screen.
 * **Silent Visual Feedback:** Pairing a flashing status LED with a high-contrast OLED screen makes incoming messages immediately noticeable in quiet spaces like classrooms or study halls.
 
-<!-- ADD IMAGE HERE: Photo of laid-out hardware components -->
+<!-- ADD IMAGE HERE: <img src="/sonamm/documentation/blink-hardware-exploded.jpg" alt="Internal Hardware Components Layout" width="450"> -->
 
 ---
 
 ## Circuit Diagram & Wiring
 
-<!-- ADD IMAGE HERE: Circuit wiring diagram -->
+<!-- ADD IMAGE HERE: <img src="/sonamm/documentation/circuit.jpeg" alt="Blink Circuit Diagram" width="450"> -->
 
 ### Pinout Connections
 | Component | Component Pin | ESP32 Pin | Function |
@@ -108,16 +108,17 @@ Because Blink is built for quiet study halls and classrooms, it avoids loud buzz
 I started by sketching a compact, pager-inspired handheld form factor that keeps the 0.96" OLED screen recessed for protection, groups the navigation and action buttons for comfortable thumb control, and includes a dedicated power switch, status LED indicator, and corner keychain loop for everyday portability.
 
 <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-  <img src="./sketch.jpg" alt="Initial Hand-Drawn Sketch of Blink Enclosure" width="320">
-  <img src="./prototype_blink.webp" alt="Blink Outer Enclosure Render" width="320">
+  <img src="/sonamm/documentation/sketch.jpg" alt="Initial Hand-Drawn Sketch of Blink Enclosure" width="320">
+  <img src="/sonamm/documentation/prototype_blink.webp" alt="Blink Outer Enclosure Render" width="320">
 </div>
 
 *Left: Initial hand-drawn layout sketch showing button placement and keychain loop. Right: Outer enclosure render showing the screen window and button layout.*
 
-### Final Clean Enclosure & Internal Hardware Layout
+### Final Clean Enclosure & Assembly Steps
 To keep the exterior minimalist, the final outer shell removes molded text labels in favor of clean tactile iconography. Inside, the housing is partitioned to hold the ESP32 board, 0.96" I2C OLED display, four tactile push buttons, 5mm status LED with a 220Ω resistor, and a 3.7V LiPo battery pack.
 
-<!-- ADD IMAGE HERE: Clean navy blue enclosure render, exploded hardware layout, CAD, and slicer screenshots -->
+<!-- ADD IMAGE HERE: <img src="/sonamm/documentation/blink-design-clean.jpg" alt="Final Clean Navy Blue Blink Enclosure" width="320"> -->
+<!-- ADD IMAGE HERE: <img src="/sonamm/documentation/blink-assembly-steps.jpg" alt="Step-by-Step Hardware Assembly" width="450"> -->
 
 ---
 
@@ -128,7 +129,7 @@ To keep the exterior minimalist, the final outer shell removes molded text label
 2. **Menu Navigation:** Pressing **Up** or **Down** updates the selected index in an array of preset messages (*"Need help?"*, *"On my way"*, *"Free to talk?"*, *"Take a break"*) and refreshes the OLED screen.
 3. **Send & Receive Callbacks:** Pressing **Send** transmits the selected string via `esp_now_send()`. When the receiving unit triggers `OnDataRecv()`, it displays the incoming text and blinks `GPIO 2` until **Acknowledge** is pressed.
 
-<!-- ADD IMAGE HERE: Arduino IDE code and Serial Monitor screenshots -->
+<!-- ADD IMAGE HERE: <img src="/sonamm/documentation/arduino-code.png" alt="Arduino IDE Firmware Code" width="450"> -->
 
 ---
 
@@ -142,4 +143,4 @@ To keep the exterior minimalist, the final outer shell removes molded text label
    * *Issue:* Holding the **Up** button (`GPIO 12`) while plugging in USB prevented the ESP32 from booting properly because `GPIO 12` is a flash-voltage strapping pin.
    * *Fix:* Added a startup delay and documented releasing all buttons during power-on so the board boots reliably.
 
-<!-- ADD IMAGE HERE: Breadboard wiring photos, OLED screen tests, and working prototype photos -->
+<!-- ADD IMAGE HERE: <img src="/sonamm/documentation/breadboard-test.jpg" alt="Breadboard Prototype Testing" width="450"> -->

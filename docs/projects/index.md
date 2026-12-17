@@ -12,20 +12,19 @@ A collection of ideas, experiments, and creations exploring how to bring possibi
 
 <div class="card" markdown>
 
-### Project 01 — Predefined-Message Wireless Communicator
+### Project 01 — Blink
 
 A compact, portable wireless device for exchanging short, predefined messages between students over Wi-Fi.
 
 **Focus:** ESP32 · Wireless Communication · UI · Product Design  
 **Status:** Concept & Early Development
 
-[:octicons-arrow-right-24: View Project Details](wireless-communicator.md)
-
+[[:octicons-arrow-right-24: View Project Details](Blink.md)
 </div>
 
 <div class="card" markdown>
 
-### Project 02 — 3D-Printed Cassette MP3 Player
+### Project 02 — Cassette
 
 A portable digital music player built around an ESP32-S3 inside a custom 3D-printed cassette shell with animated display reels.
 

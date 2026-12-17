@@ -22,6 +22,11 @@ I wanted to take that old design and turn it into something more modern.
 
 Instead of making a cassette-shaped object just for decoration, I want to make it functional. It should be able to play digital music while still keeping the appearance of a traditional cassette.
 
+![Sony cassette inspiration](cassette_inspo.jpg)
+
+*Figure 1. Sony cassette tape used as a visual reference for my project.*
+
+
 ### Design Goals
 
 - Make a functional music player inspired by an old cassette tape.

@@ -115,9 +115,13 @@ I started by sketching a compact, pager-inspired handheld form factor that keeps
 ### Final Clean Enclosure & Internal Hardware Layout
 To keep the exterior minimalist, the final outer shell removes molded text labels in favor of clean tactile iconography. Inside, the housing is partitioned to hold the ESP32 board, 0.96" I2C OLED display, four tactile push buttons, 5mm status LED with a 220Ω resistor, and a 3.7V LiPo battery pack.
 
-<!-- ADD IMAGE HERE: Clean navy blue enclosure render, exploded hardware layout, CAD, and slicer screenshots -->
+### 3D Enclosure Design (Tinkercad)
 
----
+I modeled a pager-style enclosure for **Blink 2026** in Tinkercad with a 2 mm wall thickness, a recessed OLED screen window, a status LED pinhole, and six tactile button cutouts.
+
+![Blink 2026 3D Enclosure](Blink_%203D.png)
+ *3D model of the Blink 2026 enclosure showing the recessed OLED screen, status LED pinhole, and 6-button layout.*
+ ---
 
 ## Firmware & Code
 

@@ -31,7 +31,7 @@ A portable digital music player built around an ESP32-S3 inside a custom 3D-prin
 **Focus:** Digital Audio · ESP32-S3 · 3D Printing · Industrial Design  
 **Status:** Concept & Electronics Planning
 
-[:octicons-arrow-right-24: View Project Details](cassette-mp3-player.md)
+[:octicons-arrow-right-24: View Project Details](cassette.md)
 
 </div>
 <div class="card" markdown>

@@ -19,7 +19,7 @@ A compact, portable wireless device for exchanging short, predefined messages be
 **Focus:** ESP32 · Wireless Communication · UI · Product Design  
 **Status:** Concept & Early Development
 
-[[:octicons-arrow-right-24: View Project Details](Blink.md)
+[:octicons-arrow-right-24: View Full Documentation](../documentation/Blink.md)
 </div>
 
 <div class="card" markdown>

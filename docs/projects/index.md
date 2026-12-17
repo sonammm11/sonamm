@@ -34,5 +34,16 @@ A portable digital music player built around an ESP32-S3 inside a custom 3D-prin
 [:octicons-arrow-right-24: View Project Details](cassette-mp3-player.md)
 
 </div>
+<div class="card" markdown>
 
+### Project 03 - Habit Tap Board
+
+A wall-mountable wooden habit tracker with tactile push buttons and backlit acrylic icons powered by an ESP32.
+
+**Focus:** ESP32 · Laser Cutting · 3D Printing · LED Feedback
+**Status:** Concept & Prototype Planning
+
+[:octicons-arrow-right-24: View Project Details](habit_tracker.md)
+
+</div>
 </div>
